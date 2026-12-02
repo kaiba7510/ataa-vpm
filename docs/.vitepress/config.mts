@@ -30,6 +30,7 @@ export default defineConfig({
         text: 'はじめに',
         items: [
           { text: 'ATAA とは', link: '/guide/what' },
+          { text: 'FaceMap ってなに？', link: '/guide/facemap' },
           { text: 'VCC / ALCOM に追加', link: '/add' },
           { text: '体験版と製品版の違い', link: '/guide/editions' },
           { text: '導入方法', link: '/guide/install' },

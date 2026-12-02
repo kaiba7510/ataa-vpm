@@ -3,6 +3,8 @@
 VRChat Creator Companion（VCC）または ALCOM に、ATAA のリポジトリを追加します。
 追加すると、プロジェクトの管理画面から ATAA を入れたり更新したりできるようになります。
 
+ATAA で使う基準データ「FaceMap」については、[FaceMap ってなに？](/guide/facemap) をご覧ください。
+
 ::: tip 追加する前に
 [利用規約](/terms) をお読みください。導入した時点で、利用規約に同意したものとみなします。
 :::
